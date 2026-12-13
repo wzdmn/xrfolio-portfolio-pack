@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Tower — Four Flights (local preview)</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:linear-gradient(180deg,#bfe3ff,#fff4e0);color:#123}
+main{max-width:960px;margin:auto;padding:32px 20px 64px}
+h1{font-size:44px;margin:8px 0}.role{font-size:19px;color:#345}
+.board{background:#123;color:#ffb020;padding:14px 18px;border-radius:10px;letter-spacing:1px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:18px;margin-top:22px}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 4px 18px #0002}
+.tag{color:#b26a00;font-weight:800;letter-spacing:1px}
+a{color:#06c}.ai{font-size:13px;color:#567;border-top:1px solid #eee;padding-top:8px}
+.note{font-size:13px;color:#567}
+</style></head><body><main>
+<p class="note">LOCAL PREVIEW ONLY — rebuild this content yourself in the XRfolio builder. See PORTFOLIO-PACK.md.</p>
+<h1>The Tower — Four Flights</h1>
+<p class="role">Air Traffic Control undergraduate → Supply Chain &amp; Operations builder. I sequence complex systems so nothing collides.</p>
+<p>I'm a 28-year-old undergraduate in Air Traffic Control at China Civil Aviation University, pivoting into supply chain and operations. ATC taught me to think in queues, capacity, separation and deadlines; I now build the tools that make those ideas visible. Every project here is public, tested, and runs offline or locally. I'm looking for supply-chain / operations roles and internships where queueing, scheduling and honest measurement matter. Cleared for your team?</p>
+<p class="board">NOW BOARDING — 4 FLIGHTS · All public · All tested · Links on every gate</p>
+<div class="grid">
+<section class="card"><p class="tag">FLIGHT 01 · VRM-FORGE — CLEARED</p>
+<p><b>Problem:</b> A usable avatar from one illustration normally means days of manual 3D work.</p>
+<p><b>Process:</b> One image → Tripo 3D → local decimation (~1.48M → ~19.5k faces) → 65-joint rig → repair → split → 6 expressions + MToon → spring bones → VRM 1.0, checkpointed at every step.</p>
+<p><b>Result:</b> Live-tested end to end, ~55 credits (~¥3.85) per character, 6 in the library.</p>
+<p><a href="https://github.com/wzdmn/vrm-forge">github.com/wzdmn/vrm-forge</a></p>
+<p class="ai">AI disclosure: AI tools generated a substantial part of the code and 3D models (Tripo); I directed, integrated, tested and verified.</p></section>
+<section class="card"><p class="tag">FLIGHT 02 · RUNWAYLAB — CLEARED</p>
+<p><b>Problem:</b> Why does a 10% busier airport feel twice as delayed?</p>
+<p><b>Process:</b> Seeded discrete-event runway simulation cross-checked against Allen–Cunneen / Erlang-C analytic delay. Five controls, five scenarios, hockey-stick chart, CSV export, offline.</p>
+<p><b>Result:</b> Default capacity ≈49.6 movements/hour; 10 tests pass. Educational, not for operations.</p>
+<p><a href="https://github.com/wzdmn/runwaylab-simulator">github.com/wzdmn/runwaylab-simulator</a></p>
+<p class="ai">AI disclosure: AI tools generated a substantial part of the code; I specified the ATC model and verified the math.</p></section>
+<section class="card"><p class="tag">FLIGHT 03 · QNX DEADLINE LENS — CLEARED</p>
+<p><b>Problem:</b> "Did any thread miss its deadline, and was a low-priority thread holding the lock?"</p>
+<p><b>Process:</b> Stdlib-only Python reads QNX 8.0-style logs, reports jitter / worst latency / misses / suspected priority inversion as one offline HTML report, with a CI gate.</p>
+<p><b>Result:</b> One command, 30-second verdict; 14 tests pass; synthetic samples honestly labelled.</p>
+<p><a href="https://github.com/wzdmn/qnx-deadline-lens">github.com/wzdmn/qnx-deadline-lens</a></p>
+<p class="ai">AI disclosure: AI tools generated a substantial part of the code; I directed design and verified outputs.</p></section>
+<section class="card"><p class="tag">FLIGHT 04 · CODESTEPS — CLEARED</p>
+<p><b>Problem:</b> Beginners practise blank-page coding; real work is debugging root causes.</p>
+<p><b>Process:</b> 14 JS/Python bug challenges, 4 plausible fixes, transparent scoring, per-skill report, full keyboard/screen-reader support, one offline HTML file.</p>
+<p><b>Result:</b> Complete lab + 3-bug demo; 39 tests pass on the exact browser core.</p>
+<p><a href="https://github.com/wzdmn/codesteps-debug-lab">github.com/wzdmn/codesteps-debug-lab</a></p>
+<p class="ai">AI disclosure: AI tools generated a substantial part of the code; I designed challenges/scoring and verified them.</p></section>
+</div>
+<p style="margin-top:28px"><b>Contact:</b> [YOUR EMAIL — fill in] · <a href="https://github.com/wzdmn">github.com/wzdmn</a> · China · Open to supply-chain / operations opportunities</p>
+</main></body></html>
